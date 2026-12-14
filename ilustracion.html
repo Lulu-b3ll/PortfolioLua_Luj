@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ilustración — Lucía Ayuso Jiménez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Sour+Gummy&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var t = sessionStorage.getItem('theme') || 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="cabecera">
+    <a class="logo" href="index.html#inicio"><img class="logo-claro" src="assets/logo-claro.svg" alt="" /><img class="logo-oscuro" src="assets/logo-oscuro.svg" alt="" /><span>Lucía Ayuso Jiménez</span></a>
+    <nav class="menu">
+      <a href="index.html#info" data-es="Información" data-en="Information">Información</a>
+      <a href="index.html#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a>
+      <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+    </nav>
+    <div class="ajustes">
+      <button id="themeToggle" type="button">Modo oscuro</button>
+      <button id="langToggle" type="button" aria-label="Change language">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="sub">
+      <div class="sub-cab">
+        <h1 data-es="Ilustración" data-en="Illustration">Ilustración</h1>
+        <a class="volver" href="index.html#galeria" data-es="Volver a proyectos" data-en="Back to projects">Volver a proyectos</a>
+      </div>
+
+      <!-- Para añadir un trabajo, copia una línea <button> y cambia el nombre del archivo -->
+      <div class="galeria-sub">
+        <button type="button" class="foto-sub"><img src="assets/esqueleto.jpg" alt="Ilustración" loading="lazy" /></button>
+        <button type="button" class="foto-sub"><img src="assets/cuervo.jpg" alt="Ilustración" loading="lazy" /></button>
+        <button type="button" class="foto-sub"><img src="assets/circe.jpg" alt="Ilustración" loading="lazy" /></button>
+        <button type="button" class="foto-sub"><img src="assets/serpiente.jpg" alt="Ilustración" loading="lazy" /></button>
+        <button type="button" class="foto-sub"><img src="assets/expresiones.jpg" alt="Ilustración" loading="lazy" /></button>
+        <button type="button" class="foto-sub"><img src="assets/castillo.jpg" alt="Ilustración" loading="lazy" /></button>
+        <button type="button" class="foto-sub"><img src="assets/jerez.jpg" alt="Ilustración" loading="lazy" /></button>
+      </div>
+      <a class="volver-final" href="index.html#galeria" data-es="Volver a proyectos" data-en="Back to projects">Volver a proyectos</a>
+    </section>
+  </main>
+
+  <footer id="contacto" class="pie">
+    <div>
+      <p class="mut" data-es="Mi correo de contacto" data-en="My contact email">Mi correo de contacto</p>
+      <a class="email" href="mailto:lulucia.aj@gmail.com">lulucia.aj@gmail.com</a>
+    </div>
+    <div class="redes">
+      <a href="https://www.instagram.com/lua_luj/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/in/lucía-ayuso-jiménez-9445192a4" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="mut copy">© 2026 Lucía Ayuso Jiménez</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox"><img alt="" /></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

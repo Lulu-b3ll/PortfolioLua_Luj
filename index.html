@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucía Ayuso Jiménez — Diseñadora gráfica</title>
+  <meta name="description" content="Portfolio de Lucía Ayuso Jiménez, diseñadora gráfica en Madrid. Branding, ilustración, cartelería y packaging." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Sour+Gummy&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Aplica el tema antes de pintar para evitar parpadeos
+    (function () {
+      var t = sessionStorage.getItem('theme') || 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="cabecera">
+    <a class="logo" href="#inicio"><img class="logo-claro" src="assets/logo-claro.svg" alt="" /><img class="logo-oscuro" src="assets/logo-oscuro.svg" alt="" /><span>Lucía Ayuso Jiménez</span></a>
+    <nav class="menu">
+      <a href="#info" data-es="Información" data-en="Information">Información</a>
+      <a href="#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a>
+      <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+    </nav>
+    <div class="ajustes">
+      <button id="themeToggle" type="button">Modo oscuro</button>
+      <button id="langToggle" type="button" aria-label="Change language">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <h1 data-es="Hola! Soy <span class='script'>Lucía</span>, una diseñadora gráfica apasionada por el <span class='script'>branding</span> y la <span class='script'>ilustración</span>."
+          data-en="Hey! I'm <span class='script'>Lucía</span>, a graphic designer passionate about <span class='script'>branding</span> and <span class='script'>illustration</span>.">Diseñadora gráfica apasionada por el <span class='script'>branding</span> y la <span class='script'>ilustración</span>.</h1>
+      <p class="mut" data-es="Madrid, España · Disponible para prácticas extracurriculares"
+         data-en="Madrid, Spain · Available for extracurricular internships"> Madrid, España · Disponible para prácticas extracurriculares</p>
+    </section>
+
+    <section id="info" class="info">
+      <img class="retrato" src="assets/pfp.jpg" alt="Lucía Ayuso Jiménez" loading="lazy" />
+      <div class="info-texto">
+        <p class="grande" data-es="Mi lema es: si puedes <span class='script'>imaginarlo</span>, puedes <span class='script'>diseñarlo</span>. Creo en el poder de transformar conceptos e ideas en algo tangible y memorable."
+           data-en="My motto is: if you can <span class='script'>imagine it</span>, you can <span class='script'>design it</span>. I believe in the power of transforming concepts and ideas into something tangible and memorable.">Si puedes <span class='script'>imaginarlo</span>, puedes <span class='script'>diseñarlo</span>. Creo en el poder de transformar conceptos e ideas en algo tangible y memorable.</p>
+
+        <dl>
+          <dt class="mut" data-es="Estudios" data-en="Education">Estudios</dt>
+          <dd data-es="Grado en Diseño Gráfico, ESDM" data-en="Degree in Graphic Design, ESDM">Grado en Diseño Gráfico, ESDM</dd>
+          <dt class="mut" data-es="Idiomas" data-en="Languages">Idiomas</dt>
+          <dd data-es="Español nativo · Inglés C1" data-en="Native Spanish · English C1">Español nativo · Inglés C1</dd>
+          <dt class="mut" data-es="Software" data-en="Software">Software</dt>
+          <dd>Illustrator, Photoshop, InDesign, After Effects, Figma, Visual Studio Code, IbisPaint, MediBang, Canva, Notion</dd>
+          <dt class="mut" data-es="Áreas" data-en="Areas">Áreas</dt>
+          <dd data-es="Branding, diseño editorial, cartelería, packaging, ilustración, fotografía, diseño UI"
+              data-en="Branding, editorial design, promotional materials, packaging, illustration, photography, UI design">Branding, diseño editorial, cartelería, packaging, ilustración, fotografía, diseño UI</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <div class="lista-cab mut">
+        <span>№</span>
+        <span data-es="Proyecto" data-en="Project">Proyecto</span>
+        <span data-es="Categoría" data-en="Category">Categoría</span>
+        <span data-es="Año" data-en="Year">Año</span>
+      </div>
+      <div class="lista">
+        <a class="fila" href="#" data-id="p1">
+          <span class="n">01</span>
+          <span class="t">Caruso's</span>
+          <span class="c" data-es="Identidad de marca" data-en="Brand identity">Identidad de marca</span>
+          <span class="a">2024</span>
+        </a>
+        <a class="fila" href="#" data-id="p2">
+          <span class="n">02</span>
+          <span class="t">Teatros del Canal</span>
+          <span class="c" data-es="Rediseño de identidad" data-en="Rebranding">Rediseño de identidad</span>
+          <span class="a">2025</span>
+        </a>
+        <a class="fila" href="#" data-id="p3">
+          <span class="n">03</span>
+          <span class="t">Chimpatía</span>
+          <span class="c" data-es="Rediseño de identidad" data-en="Rebranding">Rediseño de identidad</span>
+          <span class="a">2025</span>
+        </a>
+        <a class="fila" href="#" data-id="p4">
+          <span class="n">04</span>
+          <span class="t">Bandcamp</span>
+          <span class="c" data-es="Rediseño de identidad" data-en="Rebranding">Rediseño de identidad</span>
+          <span class="a">2026</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="galeria">
+      <p class="etiqueta mut" data-es="Otros proyectos" data-en="Other projects">Otros proyectos</p>
+      <div class="categorias">
+        <a class="categoria" href="fotografia.html">
+          <span class="cat-img"><img src="assets/ss7.jpg" alt="" loading="lazy" /></span>
+          <span class="cat-info">
+            <span class="n">01</span>
+            <span class="cat-t" data-es="Fotografía" data-en="Photography">Fotografía</span>
+          </span>
+        </a>
+        <a class="categoria" href="ilustracion.html">
+          <span class="cat-img"><img src="assets/esqueleto.jpg" alt="" loading="lazy" /></span>
+          <span class="cat-info">
+            <span class="n">02</span>
+            <span class="cat-t" data-es="Ilustración" data-en="Illustration">Ilustración</span>
+          </span>
+        </a>
+        <a class="categoria" href="estampacion.html">
+          <span class="cat-img"><img src="assets/proyecto-08.jpg" alt="" loading="lazy" /></span>
+          <span class="cat-info">
+            <span class="n">03</span>
+            <span class="cat-t" data-es="Estampación" data-en="Printmaking">Estampación</span>
+          </span>
+        </a>
+        <a class="categoria" href="carteles.html">
+          <span class="cat-img"><img src="assets/proyecto-09.jpg" alt="" loading="lazy" /></span>
+          <span class="cat-info">
+            <span class="n">04</span>
+            <span class="cat-t" data-es="Carteles" data-en="Posters">Carteles</span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contacto" class="pie">
+    <div>
+      <p class="mut" data-es="Mi correo de contacto" data-en="My contact email">Mi correo de contacto</p>
+      <a class="email" href="mailto:lulucia.aj@gmail.com">lulucia.aj@gmail.com</a>
+    </div>
+    <div class="redes">
+      <a href="https://www.instagram.com/lua_luj/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/in/lucía-ayuso-jiménez-9445192a4" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="mut copy">© 2026 Lucía Ayuso Jiménez</p>
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+    <button class="cerrar" id="modalCerrar" type="button" data-es="Cerrar" data-en="Close">Cerrar</button>
+    <div class="lienzo" id="lienzo"></div>
+  </div>
+
+  <div class="lightbox" id="lightbox"><img alt="" /></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
